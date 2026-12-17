@@ -22,7 +22,7 @@
     "context-engineering"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "dev": "node scripts/serve.mjs",
@@ -40,7 +40,7 @@
     "check": "npm run secret-scan && npm run typecheck && npm run test && npm run proof"
   },
   "dependencies": {
-    "convex": "^1.41.0"
+    "convex": "1.52.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
